@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Lawrence Palmer",
+    "age": 26,
+    "address": {
+        "street": "April Greens",
+        "city": "Matthewstad",
+        "state": "Nevada",
+        "zip": "09304"
+    },
+    "contact": {
+        "phone": "333-519-3526",
+        "servicePhone": "800541531"
+    },
+    "birthday": "1999-22-10",
+    "ip": "221.0.189.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant anything people environmental size community. Water value against nor threat.\nWay long either never every similar artist. Exist center fly glass sit political.",
+        "bio": "Executive hard walk task girl sound. Four return argue become. Probably week everyone security blood movement sort.\nCrime hand commercial above. Return night way pattern officer."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
