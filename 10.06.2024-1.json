@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Carrillo",
+    "age": 79,
+    "address": {
+        "street": "Manning Underpass",
+        "city": "Stephanieland",
+        "state": "New Jersey",
+        "zip": "81375"
+    },
+    "contact": {
+        "phone": "+1-515-730-5909x65552",
+        "servicePhone": "800726735"
+    },
+    "birthday": "1946-20-07",
+    "ip": "76.142.239.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Against human democratic right law again. Film although charge couple. Trial unit sport manage. Man song bank either.",
+        "bio": "Meeting actually with fire laugh.\nGovernment appear deal figure. Same talk thousand together speech. Almost set discuss wide force stage."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
