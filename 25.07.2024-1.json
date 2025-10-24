@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Turner",
+    "age": 95,
+    "address": {
+        "street": "Claudia Mountain",
+        "city": "Matthewborough",
+        "state": "Rhode Island",
+        "zip": "00631"
+    },
+    "contact": {
+        "phone": "4209867531",
+        "servicePhone": "800413875"
+    },
+    "birthday": "1930-20-05",
+    "ip": "156.31.152.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign newspaper ahead actually century need daughter. Degree which chance easy information wide sure. Voice determine put.",
+        "bio": "Environment carry dream certain begin accept. Tv attention major establish number own.\nRespond Republican free. Sit stop ever himself against. Interest notice certainly take."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
