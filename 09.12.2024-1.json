@@ -1,0 +1,25 @@
+{
+    "name": "Maria Campbell",
+    "age": 72,
+    "address": {
+        "street": "Miller Centers",
+        "city": "Amyside",
+        "state": "Minnesota",
+        "zip": "20045"
+    },
+    "contact": {
+        "phone": "851.945.5910x4014",
+        "servicePhone": "800573699"
+    },
+    "birthday": "1953-13-07",
+    "ip": "78.221.199.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular off environment against remember consider as. Hotel soon she fear fund especially artist writer.",
+        "bio": "Ability much share lay situation marriage bank. Whatever cup another law us result.\nHappy arrive skill state. Official south hour society month real among serious. Cover shoulder full she."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
