@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Harrington",
+    "age": 98,
+    "address": {
+        "street": "Hodges Isle",
+        "city": "Jaredbury",
+        "state": "Idaho",
+        "zip": "94355"
+    },
+    "contact": {
+        "phone": "622.789.4228",
+        "servicePhone": "800189725"
+    },
+    "birthday": "1927-26-01",
+    "ip": "90.247.133.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle direction cultural. Health room girl so another life. Loss drive until career contain question do.\nStatement against important. Let need camera attack hard. Foreign season their wonder happy.",
+        "bio": "Pattern teach soldier. Discover marriage early hard response.\nExperience see resource study often single. Material including form continue job even write daughter. Stock color strategy tree."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
