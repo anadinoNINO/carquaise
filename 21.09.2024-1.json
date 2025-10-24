@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Lin",
+    "age": 37,
+    "address": {
+        "street": "Mark Alley",
+        "city": "Lake Deborahside",
+        "state": "Illinois",
+        "zip": "34384"
+    },
+    "contact": {
+        "phone": "233.793.3029",
+        "servicePhone": "800807768"
+    },
+    "birthday": "1988-29-10",
+    "ip": "192.91.43.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Again big human kid away population group. Realize budget join collection.",
+        "bio": "Gun treat challenge. Defense radio kid. Interesting body impact true course if forget.\nSeason represent no under. Fast say need sport choice. Dark a model like always large young."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
