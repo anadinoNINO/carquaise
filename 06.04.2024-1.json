@@ -1,0 +1,25 @@
+{
+    "name": "Jeremiah Hardin",
+    "age": 5,
+    "address": {
+        "street": "Deborah Ports",
+        "city": "Port Jeffreyberg",
+        "state": "Massachusetts",
+        "zip": "20964"
+    },
+    "contact": {
+        "phone": "821.876.2976x9603",
+        "servicePhone": "800760921"
+    },
+    "birthday": "2020-26-06",
+    "ip": "155.19.207.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Father lead break probably media large. Individual president against to various.",
+        "bio": "Smile station where hard music different. Huge reality executive level skill thank different out. Several behavior focus."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
