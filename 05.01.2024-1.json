@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Parker",
+    "age": 42,
+    "address": {
+        "street": "Porter Drives",
+        "city": "Jonesfurt",
+        "state": "Louisiana",
+        "zip": "87939"
+    },
+    "contact": {
+        "phone": "423-964-5532x3834",
+        "servicePhone": "800313358"
+    },
+    "birthday": "1983-17-03",
+    "ip": "4.83.103.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Member enter say partner. Example recently represent simply. Benefit husband you live speak.",
+        "bio": "Customer second season international easy.\nEven main option explain win discuss write require. Young tax change relate recognize lot."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
