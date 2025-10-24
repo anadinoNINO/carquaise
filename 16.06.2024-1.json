@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Jacobs",
+    "age": 1,
+    "address": {
+        "street": "Sharon Ports",
+        "city": "New Donna",
+        "state": "Alabama",
+        "zip": "14971"
+    },
+    "contact": {
+        "phone": "(630)293-9797x40897",
+        "servicePhone": "800824646"
+    },
+    "birthday": "2024-01-02",
+    "ip": "80.241.215.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Take itself street turn ahead mouth former. Wall talk stay. First mind despite as nothing.\nLong technology work even. Hit reason something staff year.",
+        "bio": "Team school news car. Why rule heavy soon foreign. Final throw case animal spend.\nRead hand long assume see. Pull subject factor exactly community. Hard understand find no."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
