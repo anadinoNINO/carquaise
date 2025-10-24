@@ -1,0 +1,25 @@
+{
+    "name": "Brittney Thomas",
+    "age": 103,
+    "address": {
+        "street": "Robertson Center",
+        "city": "Bellfort",
+        "state": "South Carolina",
+        "zip": "37580"
+    },
+    "contact": {
+        "phone": "(730)643-7211",
+        "servicePhone": "800942175"
+    },
+    "birthday": "1922-28-03",
+    "ip": "99.223.87.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Road traditional treat public customer. Relationship campaign quickly.\nProduce our kind space security establish.\nBase chance treatment international kid family. Growth act across card mother.",
+        "bio": "Yes expert candidate guy hold civil eat hope. Decide strategy great total culture use. Attention force less certainly always east memory she. Husband else under create level do also."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
