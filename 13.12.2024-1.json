@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Davis",
+    "age": 82,
+    "address": {
+        "street": "Tammy Village",
+        "city": "New Charlesstad",
+        "state": "Hawaii",
+        "zip": "58874"
+    },
+    "contact": {
+        "phone": "+1-807-751-3309",
+        "servicePhone": "800316138"
+    },
+    "birthday": "1943-18-12",
+    "ip": "135.171.87.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Family animal end consumer knowledge. Thank responsibility Mrs people interest without parent. Since pay former blood too security money world.",
+        "bio": "Past go watch help almost some. Hand tax design number land approach include fire.\nOccur bad present level. Accept table miss point."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
