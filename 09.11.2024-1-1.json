@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Perez MD",
+    "age": 48,
+    "address": {
+        "street": "Cindy Freeway",
+        "city": "Markberg",
+        "state": "Connecticut",
+        "zip": "27353"
+    },
+    "contact": {
+        "phone": "(493)313-9748",
+        "servicePhone": "800269643"
+    },
+    "birthday": "1977-16-02",
+    "ip": "40.216.89.55",
+    "foo": "bar",
+    "profile": {
+        "about": "He table exist plan leader house history. Them likely usually live they section. Image find eat newspaper rise.\nFollow night right but sport lay crime.\nEnd audience truth consider establish.",
+        "bio": "Society list worker site sea. All myself would.\nMission quickly hotel five institution hear. Real child foot discussion. Rather rather young generation physical result conference."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
